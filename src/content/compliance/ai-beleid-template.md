@@ -131,6 +131,8 @@ Tabel: datazones voor Claude-gebruik, stand 22 oktober 2026.
 
 Twijfel je tussen twee zones, kies dan de strengste. Een voorbeeld: de bedrijfsnaam van een klant uit het Handelsregister van de KvK is groen, de naam van je contactpersoon daar is oranje en zijn BSN is rood.
 
+De zones gelden ook voor presentaties. Werk je met Claude in PowerPoint, dan gaat de inhoud van je slides naar Anthropic. PPT Academy legt in [Claude in PowerPoint: wat kun je ermee en hoe begin je?](https://pptacademy.nl/claude-in-powerpoint/) uit hoe dat werkt en waarom je vooraf afspreekt welke presentaties erin mogen.
+
 <!-- figuur:1 -->
 
 ## Het ai gebruiksbeleid claude om te kopiëren
