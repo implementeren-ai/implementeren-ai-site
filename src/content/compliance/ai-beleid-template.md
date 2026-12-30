@@ -1,7 +1,7 @@
 ---
 title: "Claude AI-beleid template voor MKB"
 titleTag: "AI-beleid template voor Claude: invulbaar voorbeeld voor MKB"
-metaDescription: "Een invulbaar AI-gebruiksbeleid voor Claude in tien artikelen, met datazones en rollen. Afgestemd op de AI Act na de AI Omnibus (stand oktober 2026)."
+metaDescription: "Een invulbaar AI-gebruiksbeleid voor Claude in tien artikelen, met datazones en rollen. Afgestemd op de AI Act na de AI Omnibus (stand december 2026)."
 h1: "AI beleid MKB template voor Claude-gebruik"
 targetKeywords:
   - claude ai beleid voorbeeld
@@ -34,7 +34,7 @@ competitors:
 disclaimer: juridisch
 status: published
 publishDate: 2026-11-12
-updatedDate: null
+updatedDate: 2026-12-30
 reviewedBy: "Camiel Wits"
 reviewedDate: 2026-11-10
 changelogLine: null
@@ -80,10 +80,10 @@ faq:
   - question: "Kan ik dit beleid ook gebruiken voor ChatGPT of Copilot?"
     answer: "Ja. De opbouw werkt voor elk AI-hulpmiddel. Neem elke tool op in de lijst van goedgekeurde tools en controleer per tool of er een verwerkersovereenkomst is en of de aanbieder je data gebruikt voor training. Die afspraken verschillen per aanbieder en per abonnement."
   - question: "Hoe vaak werk ik het AI-beleid bij?"
-    answer: "Plan minstens twee keer per jaar een controle. Werk het daarnaast bij als je een nieuwe tool toelaat, als een aanbieder zijn voorwaarden wijzigt of als er nieuwe AI Act-regels gaan gelden. De eerstvolgende datum is 2 december 2026, met een nieuw verbod op AI die zonder toestemming intiem beeld maakt. Houd wijzigingen bij in het versielog onderaan het beleid."
+    answer: "Plan minstens twee keer per jaar een controle. Werk het daarnaast bij als je een nieuwe tool toelaat, als een aanbieder zijn voorwaarden wijzigt of als er nieuwe AI Act-regels gaan gelden. De eerstvolgende datum is 2 december 2027, wanneer de regels voor hoog-risicosystemen uit bijlage III gaan gelden. Houd wijzigingen bij in het versielog onderaan het beleid."
 ---
 
-Je team gebruikt Claude, officieel of op eigen initiatief. Zonder afspraken bepaalt iedereen zelf welke klantdata in een prompt mag. Op deze pagina vind je een ai beleid mkb template voor Claude dat je kopieert en invult. Het is afgestemd op de AI Act zoals die er in oktober 2026 voor staat, na de AI Omnibus.
+Je team gebruikt Claude, officieel of op eigen initiatief. Zonder afspraken bepaalt iedereen zelf welke klantdata in een prompt mag. Op deze pagina vind je een ai beleid mkb template voor Claude dat je kopieert en invult. Het is afgestemd op de AI Act zoals die er in december 2026 voor staat, na de AI Omnibus.
 
 ## Is een AI-beleid verplicht onder de AI Act?
 
@@ -93,13 +93,13 @@ De AI Omnibus (Verordening (EU) 2026/1744) is op 27 juli 2026 in werking getrede
 
 Een beleid is daarom geen wettelijk formulier. Het is de plek waar je vastlegt welke maatregelen je neemt. Wat er verder geldt en wanneer, lees je in [Claude en de EU AI Act voor het MKB](/compliance/ai-act-mkb).
 
-Tabel: AI Act-data die dit beleid raken, stand 22 oktober 2026.
+Tabel: AI Act-data die dit beleid raken, stand 30 december 2026.
 
 | Datum | Wat geldt er | Wat betekent het voor je beleid |
 |---|---|---|
 | 2 februari 2025 | Artikel 4 (AI-geletterdheid) en de verboden praktijken | Training en vastlegging horen in het beleid |
 | 2 augustus 2026 | Artikel 50 (transparantie) en start van het toezicht | Regels voor gepubliceerde AI-tekst en deepfakes |
-| 2 december 2026 | Nieuw verbod op AI die zonder toestemming intiem beeld maakt | Opnemen bij verboden gebruik |
+| 2 december 2026 | Verbod op AI die zonder toestemming intiem beeld maakt, nu van kracht | Opnemen bij verboden gebruik |
 | 2 december 2027 | Regels voor hoog-risicosystemen uit bijlage III | Alleen als je AI inzet voor werving, krediet of vergelijkbare besluiten |
 | 2 augustus 2028 | Regels voor hoog-risico AI in gereguleerde producten (bijlage I) | Voor de meeste MKB-bedrijven niet van toepassing |
 

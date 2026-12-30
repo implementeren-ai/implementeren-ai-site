@@ -29,6 +29,7 @@ schemaTypes:
 author: camiel
 status: review
 publishDate: 2026-11-05
+updatedDate: 2026-12-30
 reviewedBy: "Camiel Wits"
 reviewedDate: 2026-11-05
 vendor: copilot
@@ -37,6 +38,9 @@ claudeSibling: /vergelijken/claude-vs-copilot
 disclaimer: juridisch-fiscaal
 kortAntwoord: 'Kies Microsoft 365 Copilot als je team de hele dag in Outlook, Word, Excel en Teams werkt en AI wil die je mail, agenda en documenten kan gebruiken. Dat kost €18,20 per gebruiker per maand bij een jaarabonnement, exclusief btw, bovenop je Microsoft 365 Business-abonnement. Kies ChatGPT Business als je een losse assistent wilt met eigen GPT''s en koppelingen naar ook niet-Microsoft-software. Een Standard-plek kost 20 dollar per gebruiker per maand bij jaarbetaling. Copilot Chat zit al gratis in Microsoft 365. Prijzen gecontroleerd op 23 november 2026.'
 bronnen:
+  - titel: 'Microsoft Learn, Claude models from Anthropic in Microsoft Online Services (bijgewerkt 23 december 2026)'
+    url: https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor
+    geraadpleegd: 30 december 2026
   - titel: 'Microsoft, Microsoft Copilot voor kleine bedrijven (prijzen, regio Nederland)'
     url: https://www.microsoft.com/nl-nl/copilot/solutions/business?market=nl
     geraadpleegd: 23 november 2026
@@ -82,7 +86,7 @@ faq:
   - question: Traint Microsoft of OpenAI op mijn bedrijfsgegevens?
     answer: 'Niet standaard. Microsoft schrijft dat prompts, antwoorden en gegevens uit Microsoft Graph niet worden gebruikt om de onderliggende modellen te trainen. OpenAI schrijft dat het standaard niet traint op data uit ChatGPT Business en Enterprise.'
   - question: Blijven mijn gegevens in Europa?
-    answer: 'Bij Copilot blijft verkeer van EU-gebruikers binnen de EU Data Boundary van Microsoft, met uitzondering van Anthropic-modellen en zoekopdrachten naar Bing. Bij ChatGPT Business kies je een opslagregio bij het afrekenen, maar die optie wordt geleidelijk uitgerold en dekt alleen opslag. ChatGPT Enterprise biedt opslag en verwerking in Europa.'
+    answer: 'Bij Copilot blijft verkeer van EU-gebruikers binnen de EU Data Boundary van Microsoft, met uitzondering van zoekopdrachten naar Bing en een deel van de Anthropic-modellen. Sinds 9 december 2026 kunnen klanten die daarvoor in aanmerking komen Claude Opus 5.5 en Sonnet 5.5 binnen de EU Data Boundary laten verwerken. Bij ChatGPT Business kies je een opslagregio bij het afrekenen, maar die optie wordt geleidelijk uitgerold en dekt alleen opslag. ChatGPT Enterprise biedt opslag en verwerking in Europa.'
 ---
 
 Copilot vs ChatGPT is voor veel MKB-bedrijven de eerste AI-keuze. Je hebt Microsoft 365 al, dus Copilot ligt voor de hand. Tegelijk gebruiken medewerkers vaak al ChatGPT op een eigen account. Welke van de twee zet je zakelijk neer?
@@ -131,7 +135,7 @@ Beide leveranciers trainen in de zakelijke versies standaard niet op je gegevens
 
 Een verwerkersovereenkomst is er bij allebei. Bij Microsoft vallen Copilot en Copilot Chat onder de Data Protection Addendum en de Product Terms, met Microsoft als verwerker. OpenAI sluit een Data Processing Addendum af voor ChatGPT Business, Enterprise en de API, via een formulier.
 
-Het verschil zit in de locatie. Copilot-verkeer van EU-gebruikers blijft binnen de EU Data Boundary van Microsoft. Twee uitzonderingen: Anthropic-modellen in Copilot en zoekopdrachten naar Bing vallen erbuiten. Bij ChatGPT Business kies je een opslagregio bij het afrekenen, maar OpenAI rolt dat geleidelijk uit en het geldt alleen voor opslag, niet voor verwerking. Een kopie van prompts en antwoorden wordt tijdelijk in de Verenigde Staten bewaard voor misbruikcontrole. Opslag en verwerking in Europa biedt OpenAI voor nieuwe Enterprise-klanten.
+Het verschil zit in de locatie. Copilot-verkeer van EU-gebruikers blijft binnen de EU Data Boundary van Microsoft. Er zijn uitzonderingen. Zoekopdrachten naar Bing vallen erbuiten. Van de Anthropic-modellen in Copilot kunnen sinds 9 december 2026 alleen Claude Opus 5.5 en Sonnet 5.5 binnen de EU Data Boundary worden verwerkt, voor klanten die daarvoor in aanmerking komen en in het beheercentrum voor verwerking in de EU kiezen. Bij ChatGPT Business kies je een opslagregio bij het afrekenen, maar OpenAI rolt dat geleidelijk uit en het geldt alleen voor opslag, niet voor verwerking. Een kopie van prompts en antwoorden wordt tijdelijk in de Verenigde Staten bewaard voor misbruikcontrole. Opslag en verwerking in Europa biedt OpenAI voor nieuwe Enterprise-klanten.
 
 Werk je met persoonsgegevens, loop dan het [DPIA-stappenplan](/compliance/dpia-stappenplan) door, welke tool je ook kiest.
 

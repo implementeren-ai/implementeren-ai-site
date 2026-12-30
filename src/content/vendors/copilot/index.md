@@ -30,6 +30,7 @@ schemaTypes:
 author: camiel
 status: review
 publishDate: 2026-11-05
+updatedDate: 2026-12-30
 reviewedBy: "Camiel Wits"
 reviewedDate: 2026-11-05
 vendor: copilot
@@ -38,6 +39,9 @@ claudeSibling: /vergelijken/claude-vs-copilot
 disclaimer: juridisch-fiscaal
 kortAntwoord: 'Microsoft Copilot zakelijk bestaat uit twee lagen. Copilot Chat zit zonder extra licentie in een geschikt Microsoft 365-abonnement en werkt vooral met webinformatie en wat je zelf aanlevert. De betaalde licentie brengt Copilot in Word, Excel, PowerPoint, Outlook en Teams en laat het zoeken in je eigen werkgegevens. Voor het MKB heet die licentie Microsoft 365 Copilot Bedrijven: €18,20 per gebruiker per maand bij een jaarabonnement, exclusief btw, tot 300 gebruikers. Prijzen gecontroleerd op 23 november 2026.'
 bronnen:
+  - titel: 'Microsoft Learn, Claude models from Anthropic in Microsoft Online Services (bijgewerkt 23 december 2026)'
+    url: https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor
+    geraadpleegd: 30 december 2026
   - titel: 'Microsoft, Microsoft Copilot voor kleine bedrijven (prijzen, regio Nederland)'
     url: https://www.microsoft.com/nl-nl/copilot/solutions/business?market=nl
     geraadpleegd: 23 november 2026
@@ -71,7 +75,7 @@ faq:
   - question: Kan Copilot bestanden zien die een medewerker niet hoort te zien?
     answer: 'Copilot toont volgens Microsoft alleen gegevens waar een gebruiker minimaal leesrechten op heeft. Staat een map in SharePoint te ruim open, dan kan Copilot die inhoud dus wel gebruiken. Ruim daarom eerst de rechten in SharePoint en OneDrive op voordat je licenties uitdeelt.'
   - question: Blijven mijn Copilot-gegevens in de EU?
-    answer: 'Voor gebruikers in de EU blijft het verkeer naar het taalmodel binnen de EU Data Boundary, schrijft Microsoft. Er zijn uitzonderingen: zoekopdrachten naar Bing vallen er niet onder, en modellen van Anthropic vallen er op dit moment ook buiten. Leg vast welke instellingen je daarvoor kiest.'
+    answer: 'Voor gebruikers in de EU blijft het verkeer naar het taalmodel binnen de EU Data Boundary, schrijft Microsoft. Er zijn uitzonderingen: zoekopdrachten naar Bing vallen er niet onder, en modellen van Anthropic maar deels. Sinds 9 december 2026 kunnen klanten die daarvoor in aanmerking komen Claude Opus 5.5 en Sonnet 5.5 binnen de EU Data Boundary laten verwerken. Andere Claude-modellen vallen er nog niet onder. Leg vast welke instellingen je daarvoor kiest.'
 ---
 
 Wie zoekt op Microsoft Copilot zakelijk, komt een handvol namen tegen die op elkaar lijken: Microsoft 365 Copilot, Copilot Chat, Copilot Business en de Copilot-app die je thuis gebruikt. Het zijn verschillende producten met andere voorwaarden, en het verschil bepaalt wat je betaalt en wat er met je gegevens gebeurt.
@@ -136,7 +140,7 @@ Microsoft raadt aan om oversharing eerst op te lossen met SharePoint Advanced Ma
 Bij zakelijk gebruik is Microsoft verwerker onder de verwerkersvoorwaarden (DPA) en de Product Terms. Voor gebruikers in de EU blijft het verkeer naar het taalmodel binnen de EU Data Boundary. Twee uitzonderingen staan in de documentatie van Microsoft:
 
 - zoekopdrachten naar Bing vallen onder de Microsoft Services Agreement, met Microsoft als zelfstandig verwerkingsverantwoordelijke, en niet onder de EU Data Boundary;
-- modellen van Anthropic die je in Copilot kunt aanzetten, vallen op dit moment buiten de EU Data Boundary.
+- modellen van Anthropic vallen er maar deels onder. Sinds 9 december 2026 kunnen klanten die daarvoor in aanmerking komen Claude Opus 5.5 en Sonnet 5.5 binnen de EU Data Boundary laten verwerken. Andere Claude-modellen nog niet. De beheerder kiest daarvoor **Models hosted within the EU**. Staat flex routing aan, dan kan verwerking bij piekdrukte toch buiten de EU Data Boundary plaatsvinden.
 
 Dat betekent niet dat je klaar bent. Je moet zelf vastleggen welke gegevens erin mogen, een risicobeoordeling maken met bijvoorbeeld het [DPIA-stappenplan](/compliance/dpia-stappenplan) en je medewerkers leren hoe ze ermee werken, want [AI-geletterdheid](/compliance/ai-geletterdheid) is een verplichting uit de EU AI Act. Hoe EU-hosting bij AI-diensten in het algemeen werkt, lees je in [EU-hosting en AI](/compliance/eu-hosting).
 

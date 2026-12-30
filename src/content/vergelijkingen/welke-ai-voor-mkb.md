@@ -28,7 +28,7 @@ author: camiel
 competitors: []
 status: published
 publishDate: 2026-10-02
-updatedDate: 2026-11-23
+updatedDate: 2026-12-30
 changelogLine: null
 reviewedBy: "Camiel Wits"
 reviewedDate: 2026-10-02
@@ -52,13 +52,19 @@ bronnen:
   - titel: "Anthropic-documentatie, dataresidentie op het Claude-platform"
     url: "https://platform.claude.com/docs/en/build-with-claude/data-residency"
     geraadpleegd: "2 oktober 2026"
+  - titel: "Microsoft Learn, webzoeken in Microsoft Copilot beheren"
+    url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/manage-public-web-access"
+    geraadpleegd: "30 december 2026"
+  - titel: "Microsoft Learn, Claude models from Anthropic in Microsoft Online Services"
+    url: "https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor"
+    geraadpleegd: "30 december 2026"
 faq:
   - question: "Moet ik als MKB-bedrijf meerdere AI-tools aanschaffen?"
     answer: "Meestal niet om mee te starten. In onze trajecten komt de winst uit hoe goed een team één tool beheerst. Begin met één tool op je belangrijkste werk, maak dat succesvol, en breid pas uit als er een concreet gat is dat die tool niet dekt."
   - question: "Wat kost AI voor een MKB-bedrijf?"
     answer: "Claude Team kost 20 dollar per gebruiker per maand bij jaarbetaling. Copilot voor bedrijven kost 18,20 euro per gebruiker per maand bovenop Microsoft 365. Gemini zit in de Google Workspace-abonnementen. De prijs van ChatGPT Business verschilt per land. Reken daarnaast op tijd om het team met de tool te leren werken."
   - question: "Hoe zit het met de AVG bij deze tools?"
-    answer: "Alle vier trainen in de zakelijke variant standaard niet op je data. De locatie verschilt wel. Anthropic slaat Claude-data van het eigen platform op in de Verenigde Staten; EU-dataresidentie kan alleen via AWS Bedrock of Google Vertex AI. Microsoft houdt Copilot binnen de EU Data Boundary. Het grootste risico zien wij bij medewerkers die gevoelige data in een consumentenversie plakken."
+    answer: "Alle vier trainen in de zakelijke variant standaard niet op je data. De locatie verschilt wel. Anthropic slaat Claude-data van het eigen platform op in de Verenigde Staten; EU-dataresidentie kan alleen via AWS Bedrock of Google Vertex AI. Microsoft houdt Copilot-verkeer van EU-gebruikers in principe binnen de EU Data Boundary, met uitzonderingen zoals zoekopdrachten naar Bing en een deel van de Claude-modellen. Het grootste risico zien wij bij medewerkers die gevoelige data in een consumentenversie plakken."
 ---
 
 Welke AI moeten we nemen? Voor de meeste MKB-bedrijven is dat de eerste vraag, en meteen de verkeerde. De betere vraag is: welk werk wil je versnellen? Toch helpt een eerlijk overzicht van de vier grote opties, dus hier is het.
@@ -87,7 +93,7 @@ Prijzen gecontroleerd op 23 november 2026, exclusief btw of belasting. Microsoft
 
 ## Waar wordt je data verwerkt?
 
-Dit verschilt per aanbieder en weegt mee in je keuze. Anthropic slaat Claude-data van het eigen platform op in de Verenigde Staten. EU-dataresidentie voor Claude kan alleen via AWS Bedrock of Google Vertex AI. Microsoft houdt Copilot-verkeer van EU-gebruikers binnen de EU Data Boundary. OpenAI noemt op zijn prijspagina dataresidentie in onder meer de EU. Vraag bij OpenAI en Google na wat voor jouw abonnement geldt.
+Dit verschilt per aanbieder en weegt mee in je keuze. Anthropic slaat Claude-data van het eigen platform op in de Verenigde Staten. EU-dataresidentie voor Claude kan alleen via AWS Bedrock of Google Vertex AI. Microsoft houdt Copilot-verkeer van EU-gebruikers in principe binnen de EU Data Boundary, met uitzonderingen zoals zoekopdrachten naar Bing en een deel van de Claude-modellen. OpenAI noemt op zijn prijspagina dataresidentie in onder meer de EU. Vraag bij OpenAI en Google na wat voor jouw abonnement geldt.
 
 ## Welke AI past bij welke situatie?
 

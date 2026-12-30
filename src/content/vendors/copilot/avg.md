@@ -28,6 +28,7 @@ schemaTypes:
 author: camiel
 status: review
 publishDate: 2026-11-05
+updatedDate: 2026-12-30
 reviewedBy: "Camiel Wits"
 reviewedDate: 2026-11-05
 vendor: copilot
@@ -36,6 +37,9 @@ claudeSibling: /compliance/is-claude-veilig
 disclaimer: juridisch
 kortAntwoord: 'Microsoft 365 Copilot met een werkaccount valt onder de verwerkersvoorwaarden (DPA) van Microsoft, en prompts, antwoorden en bedrijfsdata worden niet gebruikt om de onderliggende modellen te trainen. Dat maakt Copilot nog niet vanzelf AVG-proof. De DPIA van de Rijksoverheid (tweede update, 27 mei 2026) houdt twee middelhoge en negen lage risico''s over, en jij moet zelf een DPIA doen, rechten in SharePoint en OneDrive opschonen en afspraken maken met je medewerkers. Stand 5 november 2026.'
 bronnen:
+  - titel: 'Microsoft Learn, Claude models from Anthropic in Microsoft Online Services (bijgewerkt 23 december 2026)'
+    url: https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor
+    geraadpleegd: 30 december 2026
   - titel: 'Microsoft Learn, Data, Privacy, and Security for Microsoft Copilot'
     url: https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy
     geraadpleegd: 5 november 2026
@@ -80,7 +84,7 @@ faq:
   - question: Heb ik een DPIA nodig voor Copilot?
     answer: 'Als Copilot bij persoonsgegevens kan, zoals mail, klantdossiers of HR-documenten, is een DPIA in de praktijk nodig. De Rijksoverheid en de Autoriteit Persoonsgegevens behandelen Copilot als een verwerking met risico''s die je vooraf moet beoordelen. De DPIA van SLM Rijk kun je als bron gebruiken, maar die vervangt je eigen DPIA niet.'
   - question: Blijven mijn Copilot-gegevens in de EU?
-    answer: 'Voor EU-klanten valt Microsoft 365 Copilot onder de EU Data Boundary. Er zijn uitzonderingen: zoekopdrachten naar Bing, modellen van Anthropic en flex routing. Flex routing staat aan voor tenants die na 25 maart 2026 zijn aangemaakt en kan verwerking in de VS, Canada of Australië toestaan bij piekbelasting. Je beheerder kan het uitzetten.'
+    answer: 'Voor EU-klanten valt Microsoft 365 Copilot onder de EU Data Boundary. Er zijn uitzonderingen: zoekopdrachten naar Bing, een deel van de Claude-modellen van Anthropic en flex routing. Sinds 9 december 2026 kunnen klanten die daarvoor in aanmerking komen Claude Opus 5.5 en Sonnet 5.5 binnen de EU Data Boundary laten verwerken. Flex routing staat aan voor tenants die na 25 maart 2026 zijn aangemaakt en kan verwerking in de VS, Canada of Australië toestaan bij piekbelasting. Je beheerder kan het uitzetten.'
   - question: Kan Copilot documenten zien die een medewerker niet mag zien?
     answer: 'Nee, Copilot toont alleen gegevens waar de gebruiker minstens leesrechten op heeft. Het probleem zit in rechten die te ruim staan. Een salarisbestand in een open SharePoint-map kan Copilot gewoon vinden en samenvatten voor iedereen met toegang tot die map.'
   - question: Wat is het verschil tussen Copilot Chat en Microsoft 365 Copilot?
@@ -118,7 +122,7 @@ Eén uitzondering valt op. Als Copilot op internet zoekt, stuurt het een korte z
 Voor EU-gebruikers blijft het verkeer van Copilot binnen de EU Data Boundary, schrijft Microsoft. Er zijn drie uitzonderingen die je moet kennen:
 
 1. Zoekopdrachten naar Bing vallen niet onder de EU Data Boundary.
-2. Modellen van Anthropic, die Microsoft als subverwerker in Copilot aanbiedt, vallen er voorlopig buiten.
+2. Modellen van Anthropic, die Microsoft als subverwerker in Copilot aanbiedt, vallen er maar deels onder. Sinds 9 december 2026 kunnen klanten die daarvoor in aanmerking komen Claude Opus 5.5 en Sonnet 5.5 binnen de EU Data Boundary laten verwerken. Andere Claude-modellen nog niet. De beheerder kiest daarvoor **Models hosted within the EU**.
 3. **Flex routing.** Daarmee mag de verwerking door het taalmodel bij piekbelasting buiten de EU gebeuren, volgens Microsoft in de Verenigde Staten, Canada of Australië. Flex routing staat standaard aan voor tenants die na 25 maart 2026 zijn aangemaakt. Opgeslagen data blijft in de EU, op beperkte gepseudonimiseerde gegevens na.
 
 Je beheerder zet flex routing uit in het Microsoft 365-beheercentrum, onder Copilot, Instellingen, Alles weergeven, Flex routing during peak load periods. Kies daar Do not allow flex routing. Meer over Europese verwerking lees je in ons stuk over [EU-hosting](/compliance/eu-hosting).
