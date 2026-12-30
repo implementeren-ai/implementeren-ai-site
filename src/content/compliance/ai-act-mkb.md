@@ -32,7 +32,7 @@ competitors:
 disclaimer: juridisch
 status: published
 publishDate: 2026-10-02
-updatedDate: 2026-11-19
+updatedDate: 2026-12-30
 changelogLine: null
 reviewedBy: "Camiel Wits"
 reviewedDate: 2026-10-02
@@ -44,6 +44,9 @@ bronnen:
   - titel: "Europese Commissie, AI Omnibus treedt in werking (27 juli 2026)"
     url: "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
     geraadpleegd: "19 november 2026"
+  - titel: "Europese Commissie, EU ban on AI nudification apps starts to apply (2 december 2026)"
+    url: "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+    geraadpleegd: "30 december 2026"
   - titel: "Europese Commissie, AI Act Service Desk: tijdlijn invoering AI Act"
     url: "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act"
     geraadpleegd: "2 oktober 2026"
@@ -79,7 +82,7 @@ faq:
   - question: "Is de AI Act uitgesteld?"
     answer: "Gedeeltelijk. De AI Omnibus (Verordening (EU) 2026/1744) is op 27 juli 2026 in werking getreden. De regels voor hoog-risicosystemen uit bijlage III gelden daardoor vanaf 2 december 2027 en die voor AI in gereguleerde producten (bijlage I) vanaf 2 augustus 2028. De transparantieregels van artikel 50 gelden wel sinds 2 augustus 2026. Artikel 4 geldt al sinds 2 februari 2025."
   - question: "Wat is er sinds 2 augustus 2026 veranderd?"
-    answer: "Sinds 2 augustus 2026 gelden de transparantieregels van artikel 50 en zijn het Europese AI Office en de nationale autoriteiten verantwoordelijk voor toezicht en handhaving. In Nederland is de taakverdeling tussen toezichthouders nog niet wettelijk vastgelegd. Op 2 december 2026 volgt een nieuw verbod op AI die zonder toestemming seksueel expliciet beeld van mensen maakt."
+    answer: "Sinds 2 augustus 2026 gelden de transparantieregels van artikel 50 en zijn het Europese AI Office en de nationale autoriteiten verantwoordelijk voor toezicht en handhaving. In Nederland is de taakverdeling tussen toezichthouders nog niet wettelijk vastgelegd. Sinds 2 december 2026 geldt daarnaast een nieuw verbod op AI die zonder toestemming seksueel expliciet beeld van mensen maakt, en op AI die materiaal van seksueel kindermisbruik maakt."
   - question: "Wat kost AI Act-compliance voor een MKB-bedrijf?"
     answer: "Voor de meeste MKB-bedrijven is de investering vooral tijd. Je maakt een AI-inventaris, legt per tool het doel en de risicoklasse vast, schrijft een kort beleid en geeft een teamtraining. Een certificaat is voor AI-geletterdheid niet nodig; een eigen overzicht van trainingen volstaat volgens de Europese Commissie. Wie al een AVG-register bijhoudt, kent deze manier van werken."
 deadline: 2027-12-02
@@ -120,10 +123,10 @@ Wat al geldt:
 - **Sinds 2 februari 2025:** de verboden AI-praktijken (zoals social scoring en manipulatie van kwetsbare groepen) en artikel 4 over AI-geletterdheid.
 - **Sinds 2 augustus 2025:** de regels voor aanbieders van general-purpose AI-modellen zoals Claude en GPT. Dit raakt je als gebruiker vooral indirect.
 - **Sinds 2 augustus 2026:** de transparantieregels van artikel 50. Vanaf die datum zijn het Europese AI Office en de autoriteiten van de lidstaten verantwoordelijk voor toezicht en handhaving.
+- **Sinds 2 december 2026:** een nieuw verbod op AI-systemen die zonder toestemming seksueel expliciet of intiem beeld van mensen maken, of materiaal van seksueel kindermisbruik. Op die datum eindigde ook de overgangstermijn waarin aanbieders van systemen die al vóór 2 augustus 2026 op de markt waren, AI-content nog niet machineleesbaar hoefden te markeren (artikel 50 lid 2).
 
 Wat nog komt:
 
-- **2 december 2026:** een nieuw verbod op AI-systemen die zonder toestemming seksueel expliciet of intiem beeld van mensen maken, of materiaal van seksueel kindermisbruik. Op die datum eindigt ook de overgangstermijn voor aanbieders van bestaande systemen om AI-content machineleesbaar te markeren (artikel 50 lid 2).
 - **2 december 2027:** de regels voor hoog-risicosystemen uit bijlage III, zoals AI voor werving, onderwijs of kredietverlening. Vóór de omnibus stond hier 2 augustus 2026.
 - **2 augustus 2028:** de regels voor hoog-risico AI in gereguleerde producten (bijlage I).
 
@@ -148,6 +151,8 @@ De AI Act deelt toepassingen in vier risicoklassen in. De klasse volgt uit het g
 **Minimaal risico:** teksten schrijven, samenvatten, data analyseren, code reviewen, rapporten genereren. Hier valt vrijwel al het MKB-gebruik van Claude onder. Er gelden geen extra verplichtingen behalve artikel 4.
 
 **Beperkt risico (transparantie):** hier gaat artikel 50 over. De plicht om duidelijk te maken dat iemand met een AI-systeem praat, ligt bij de aanbieder van dat systeem. Bouw je zelf een chatbot voor klanten, zorg er dan voor dat bezoekers dat weten. Als deployer moet je deepfakes als zodanig kenbaar maken. Hetzelfde geldt voor AI-tekst die je publiceert om het publiek te informeren over zaken van algemeen belang. Die laatste plicht vervalt als een mens de tekst heeft beoordeeld en iemand de redactionele verantwoordelijkheid draagt.
+
+Heb je een webshop, dan legt Webshop Keurmerk in [AI-transparantieplicht per 2 augustus 2026: dit moet uw webshop weten](https://www.keurmerk.info/ai-transparantieplicht-webshops-2-augustus-2026/) uit wat dit betekent voor chatbots en AI-beelden.
 
 **Hoog risico:** AI die meebeslist over mensen, zoals sollicitantenselectie of kredietbeoordeling. De verplichtingen hiervoor gelden vanaf 2 december 2027.
 

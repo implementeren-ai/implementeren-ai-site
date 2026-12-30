@@ -136,6 +136,8 @@ Dit artikel legt uit wat de Anthropic DPA is, voor welke abonnementen hij geldt,
 
 Een Data Processing Agreement (DPA), in het Nederlands een verwerkersovereenkomst, is verplicht onder artikel 28 van de AVG (GDPR). Zodra een derde partij persoonsgegevens verwerkt namens jouw organisatie, moet je contractueel vastleggen hoe dat gebeurt. Bij zakelijk Claude-gebruik is Anthropic die verwerker en ben jij de verwerkingsverantwoordelijke. Zo staat het in de DPA zelf, en Anthropic bevestigt het in het [Privacy Center](https://privacy.claude.com/en/articles/9267385-does-anthropic-act-as-a-data-processor-or-controller).
 
+Dat speelt ook als Claude via een koppeling bij je marketingdata kan. H1 beschrijft zo'n koppeling voor e-commerce in [Van marketingdata naar marketingactie: Klaviyo en Claude zetten de volgende stap in agentic marketing](https://www.h1.nl/kenniscentrum/van-marketingdata-naar-marketingactie-klaviyo-en-claude-zetten-de-volgende-stap-in-agentic-marketing/) en wijst erop dat je dan persoonsgegevens verwerkt.
+
 De verplichting rust op jou als verwerkingsverantwoordelijke. De verwerkersovereenkomst is daarmee de juridische basis onder je Claude-gebruik. De bredere context staat in [Claude en de AVG: wat regel je als bedrijf?](/compliance).
 
 ## Voor welke Claude-abonnementen geldt de DPA?

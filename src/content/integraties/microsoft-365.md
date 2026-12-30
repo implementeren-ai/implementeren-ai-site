@@ -39,7 +39,7 @@ competitors:
   - marketplace.microsoft.com
 status: published
 publishDate: 2026-11-09
-updatedDate: null
+updatedDate: 2026-12-30
 changelogLine: null
 reviewedBy: "Camiel Wits"
 reviewedDate: 2026-11-09
@@ -52,12 +52,12 @@ bronnen:
   - titel: "Claude Help Center, Microsoft 365 connector security guide"
     url: "https://support.claude.com/en/articles/12684923-microsoft-365-connector-security-guide"
     geraadpleegd: "2026-10-22"
-  - titel: "Microsoft Learn, Anthropic models in Microsoft Online Services (bijgewerkt 18 september 2026)"
-    url: "https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor"
-    geraadpleegd: "2026-10-22"
-  - titel: "Microsoft Learn, Copilot in Microsoft 365 apps with Anthropic models (bijgewerkt 3 september 2026)"
-    url: "https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-anthropic-apps"
-    geraadpleegd: "2026-10-22"
+  - titel: "Microsoft Learn, Claude models from Anthropic in Microsoft Online Services (bijgewerkt 23 december 2026)"
+    url: "https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor"
+    geraadpleegd: "2026-12-30"
+  - titel: "Microsoft Learn, Copilot in Microsoft 365 apps with Anthropic models (bijgewerkt 12 december 2026)"
+    url: "https://learn.microsoft.com/en-us/copilot/implement/copilot-anthropic-apps"
+    geraadpleegd: "2026-12-30"
 faq:
   - question: "Heeft Claude een officiële Microsoft 365 connector?"
     answer: "Ja. Anthropic levert zelf een Microsoft 365 connector voor Claude. Die werkt op Free, Pro, Max, Team en Enterprise. De connector leest Outlook-mail, agenda's, SharePoint, OneDrive en Teams. Een Global Administrator in Microsoft Entra geeft eenmalig toestemming voor de hele tenant. Je hoeft zelf geen app-registratie of eigen MCP server te bouwen."
@@ -68,7 +68,7 @@ faq:
   - question: "Kan Claude alle mailboxen in mijn organisatie lezen?"
     answer: "Nee. De connector gebruikt delegated permissions. Claude werkt dus als de ingelogde gebruiker en ziet alleen wat die persoon in Microsoft 365 al mag zien. Dat geldt ook voor SharePoint: Claude zoekt in de hele tenant, maar alleen in sites waar de gebruiker zelf toegang toe heeft. Gedeelde mailboxen tellen mee als de gebruiker gedelegeerde toegang heeft."
   - question: "Is Claude in Microsoft Copilot hetzelfde als de connector?"
-    answer: "Nee, het zijn twee routes. Met de connector werk je in Claude en haalt Claude data uit Microsoft 365. In Microsoft Copilot kies je een Claude-model binnen Microsofts eigen product, met Anthropic als subverwerker van Microsoft. In de EU staat die tweede route standaard uit en een beheerder moet hem zelf aanzetten."
+    answer: "Nee, het zijn twee routes. Met de connector werk je in Claude en haalt Claude data uit Microsoft 365. In Microsoft Copilot kies je een Claude-model binnen Microsofts eigen product, met Anthropic als subverwerker van Microsoft. Microsoft zet Claude-modellen voor de meeste zakelijke klanten standaard aan. Sinds 9 december 2026 kunnen klanten die onder de EU Data Boundary van Microsoft vallen en daarvoor in aanmerking komen, Claude Opus 5.5 en Sonnet 5.5 binnen die grens laten verwerken. De beheerder kiest dat in het Microsoft 365-beheercentrum."
 softwareName: "Microsoft 365"
 softwareUrl: "https://www.microsoft.com/nl-nl/microsoft-365"
 ---
@@ -145,14 +145,17 @@ De security guide zegt niet in welke regio de data wordt verwerkt. Op het eigen 
 
 Ja, dat is een tweede route. Microsoft biedt Claude-modellen aan in zijn eigen producten, zoals Microsoft Copilot, Researcher, Copilot Studio, Power Platform en Copilot in de Microsoft 365-apps. Microsoft noemt Microsoft 365 Copilot inmiddels Microsoft Copilot. Anthropic werkt hier als subverwerker van Microsoft en de Product Terms en de Data Protection Addendum van Microsoft gelden.
 
-Voor Nederlandse bedrijven is dit belangrijk. Claude-modellen in deze producten vallen buiten de EU Data Boundary van Microsoft. Daarom staan ze in de EU, de EVA-landen en het Verenigd Koninkrijk standaard uit. Een beheerder met de rol AI Administrator of Global Administrator zet ze zo aan:
+Sinds 9 december 2026 kunnen klanten die onder de EU Data Boundary van Microsoft vallen en daarvoor in aanmerking komen, Claude Opus 5.5 en Claude Sonnet 5.5 gebruiken met verwerking binnen de EU Data Boundary. Microsoft zet Claude-modellen voor de meeste zakelijke klanten standaard aan. Welke klanten daarbuiten vallen, staat er niet bij, dus controleer je eigen tenant. Dat doet een beheerder met de rol AI Administrator of Global Administrator:
 
 1. Ga in het Microsoft 365-beheercentrum naar **Copilot** > **Settings** > **View all**.
 2. Kies **AI providers operating as Microsoft subprocessors**.
-3. Selecteer onder **Available subprocessors for your organization** de optie **Anthropic** en klik op **Save**.
-4. Kies welke gebruikers of groepen de modellen mogen gebruiken en klik op **Save**.
+3. Selecteer onder **Available subprocessors for your organization** de optie **Anthropic**.
+4. Kies onder **Choose which users can access Anthropic models** wie de modellen mag gebruiken en klik op **Save**.
+5. Kies welke modellen beschikbaar zijn. Met **Models hosted within the EU** zijn dat nu alleen Opus 5.5 en Sonnet 5.5. Met **Models hosted within and outside the EU** zijn alle Claude-modellen beschikbaar en kan de verwerking buiten de EU Data Boundary plaatsvinden.
 
-Voor Copilot in Word, Excel en PowerPoint bestaat in de EU een aparte instelling. Die staat standaard aan bij tenants die na 25 maart 2026 zijn aangemaakt. Bij oudere tenants staat de standaard in het Message Center, dus controleer het zelf. Sommige nieuwe modellen, zoals Fable 5.0, vallen onder "Anthropic models with Data Retention". Die vragen een aparte opt-in en dan gelden de voorwaarden en de DPA van Anthropic, met bewaring tot 30 dagen.
+Had je Claude al vóór 9 december 2026 aangezet, dan staat **Models hosted within and outside the EU** geselecteerd. Wil je dat alle verwerking binnen de EU Data Boundary blijft, kies dan **Models hosted within the EU** en zet flex routing uit. Anders kan verwerking bij piekdrukte toch daarbuiten plaatsvinden.
+
+De aparte keuze voor alleen de Microsoft 365-apps verviel op 9 december 2026. Wie die had gekozen, of nog niets, staat nu op **All users**. Andere keuzes, ook **No users**, bleven gelijk. Sommige nieuwe modellen, zoals Fable 5.0, vallen onder "Anthropic models with Data Retention". Die vragen een aparte opt-in en dan gelden de voorwaarden en de DPA van Anthropic, met bewaring tot 30 dagen.
 
 <!-- figuur:1 -->
 

@@ -164,6 +164,6 @@ Deze vragen beslissen het in de praktijk:
 2. **Welke cloud gebruik je al?** Zit je op AWS, kies dan Bedrock, en op Google Cloud het Agent Platform. Gebruik je geen van beide, begin dan bij de Anthropic API met DPA en stap over zodra het nodig is.
 3. **Welke data gaat er doorheen?** Interne documenten en code: het Anthropic-platform volstaat. Persoonsgegevens van klanten: overweeg een EU-endpoint. Data die je netwerk niet uit mag: houd die lokaal.
 
-Dit vraagstuk speelt ook bij andere AI-aanbieders, zoals ChatGPT van OpenAI en Microsoft Copilot.
+Dit vraagstuk speelt ook bij andere AI-aanbieders, zoals ChatGPT van OpenAI en Microsoft Copilot. Zie ook: [Claude in Microsoft Copilot](https://jasperbernaers.com/365tips/claude-microsoft-365-copilot-europa-eu-data-boundary/).
 
 Deze afweging maken we standaard in de eerste week van een [Claude-implementatie](/claude-implementatie), samen met de verwerkersovereenkomst en de data-afspraken. Meer achtergrond staat in het [compliance-overzicht](/compliance).
