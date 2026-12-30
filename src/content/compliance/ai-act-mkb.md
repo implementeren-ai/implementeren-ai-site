@@ -1,7 +1,7 @@
 ---
 title: "Claude en de EU AI Act voor het MKB"
 titleTag: "Claude en de EU AI Act voor MKB: wat geldt nu?"
-metaDescription: "Wat de EU AI Act in oktober 2026 betekent voor een MKB dat Claude gebruikt: wat nu al geldt, wat is uitgesteld, artikel 4 en een stappenplan."
+metaDescription: "Wat de EU AI Act in december 2026 betekent voor een MKB dat Claude gebruikt: wat nu al geldt, wat is uitgesteld, artikel 4 en een stappenplan."
 h1: "Claude en de EU AI Act voor het MKB: wat geldt er nu en wat komt er nog?"
 targetKeywords:
   - ai act
@@ -40,34 +40,34 @@ kortAntwoord: "De AI Act geldt voor elk MKB-bedrijf dat AI gebruikt. Artikel 4 o
 bronnen:
   - titel: "Europese Commissie, AI Act: regelgevend kader en tijdlijn (bijgewerkt 19 oktober 2026)"
     url: "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
-    geraadpleegd: "19 november 2026"
+    geraadpleegd: "30 december 2026"
   - titel: "Europese Commissie, AI Omnibus treedt in werking (27 juli 2026)"
     url: "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
-    geraadpleegd: "19 november 2026"
+    geraadpleegd: "30 december 2026"
   - titel: "Europese Commissie, EU ban on AI nudification apps starts to apply (2 december 2026)"
     url: "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
     geraadpleegd: "30 december 2026"
   - titel: "Europese Commissie, AI Act Service Desk: tijdlijn invoering AI Act"
     url: "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act"
-    geraadpleegd: "2 oktober 2026"
+    geraadpleegd: "30 december 2026"
   - titel: "Europese Commissie, AI Act Service Desk: artikel 4 (AI-geletterdheid)"
     url: "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4"
-    geraadpleegd: "2 oktober 2026"
+    geraadpleegd: "30 december 2026"
   - titel: "Europese Commissie, vragen en antwoorden over AI-geletterdheid (bijgewerkt 20 oktober 2026)"
     url: "https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers"
-    geraadpleegd: "19 november 2026"
+    geraadpleegd: "30 december 2026"
   - titel: "Europese Commissie, AI Act Service Desk: artikel 50 (transparantie)"
     url: "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
-    geraadpleegd: "2 oktober 2026"
+    geraadpleegd: "30 december 2026"
   - titel: "Europese Commissie, AI Act Service Desk: artikel 99 (boetes)"
     url: "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-99"
-    geraadpleegd: "2 oktober 2026"
+    geraadpleegd: "30 december 2026"
   - titel: "Europese Commissie, AI Act Service Desk: artikel 113 (toepassingsdata)"
     url: "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113"
-    geraadpleegd: "2 oktober 2026"
+    geraadpleegd: "30 december 2026"
   - titel: "Autoriteit Persoonsgegevens, AI-verordening (bijgewerkt 17 augustus 2026)"
     url: "https://www.autoriteitpersoonsgegevens.nl/themas/algoritmes-ai/ai-verordening"
-    geraadpleegd: "2 oktober 2026"
+    geraadpleegd: "30 december 2026"
   - titel: "Anthropic Privacy Center, wordt zakelijke data gebruikt voor modeltraining?"
     url: "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training"
     geraadpleegd: "2 oktober 2026"
@@ -104,7 +104,7 @@ hasTemplate: false
   - EUR-Lex zelf gaf op 2 oktober 2026 geen leesbare pagina terug (HTTP 202); de tekst is gecontroleerd via de pagina's van de Commissie.
 -->
 
-Over de AI Act gaan twee verhalen rond. Het ene zegt dat alles op 2 augustus 2026 af moest zijn, met boetes tot 35 miljoen euro. Het andere zegt dat Brussel alles heeft uitgesteld. Geen van beide klopt. Dit artikel zet op een rij wat er in oktober 2026 geldt voor een MKB-bedrijf dat met Claude of andere AI werkt, wat de AI Omnibus heeft veranderd en welke data er nog aankomen.
+Over de AI Act gaan twee verhalen rond. Het ene zegt dat alles op 2 augustus 2026 af moest zijn, met boetes tot 35 miljoen euro. Het andere zegt dat Brussel alles heeft uitgesteld. Geen van beide klopt. Dit artikel zet op een rij wat er in december 2026 geldt voor een MKB-bedrijf dat met Claude of andere AI werkt, wat de AI Omnibus heeft veranderd en welke data er nog aankomen.
 
 ## Wat is de AI Act in het kort?
 

@@ -27,7 +27,7 @@ author: camiel
 competitors: []
 status: published
 publishDate: 2026-10-02
-updatedDate: 2026-11-23
+updatedDate: 2026-12-30
 changelogLine: null
 reviewedBy: "Camiel Wits"
 reviewedDate: 2026-10-02
@@ -39,6 +39,9 @@ bronnen:
   - titel: "Microsoft Learn, data, privacy en beveiliging van Microsoft Copilot"
     url: "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy"
     geraadpleegd: "2 oktober 2026"
+  - titel: "Microsoft Learn, Claude models from Anthropic in Microsoft Online Services"
+    url: "https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor"
+    geraadpleegd: "30 december 2026"
   - titel: "Anthropic, prijzen en abonnementen van Claude"
     url: "https://claude.com/pricing"
     geraadpleegd: "23 november 2026"
@@ -57,7 +60,7 @@ faq:
   - question: "Is Copilot niet automatisch de beste keuze als we al Microsoft 365 hebben?"
     answer: "Niet automatisch. Copilot rol je uit binnen je bestaande Microsoft-tenant, en dat is makkelijk. Makkelijk uitrollen zegt nog niets over de kwaliteit van het resultaat. Voor complexe teksten, analyses en langere documenten levert Claude in onze eigen tests het betere werk. Test beide op jouw echte werk voordat je bedrijfsbreed licenties afneemt."
   - question: "Hoe zit het met de AVG bij beide tools?"
-    answer: "Beide trainen in het zakelijke abonnement standaard niet op je data. Het verschil zit in de locatie. Copilot valt volgens Microsoft onder de EU Data Boundary, behalve wanneer het Anthropic-modellen gebruikt. Anthropic slaat data van het eigen platform op in de Verenigde Staten. EU-dataresidentie voor Claude kan alleen via AWS Bedrock of Google Vertex AI."
+    answer: "Beide trainen in het zakelijke abonnement standaard niet op je data. Het verschil zit in de locatie. Copilot valt volgens Microsoft onder de EU Data Boundary. Van de Anthropic-modellen geldt dat sinds 9 december 2026 alleen voor Claude Opus 5.5 en Sonnet 5.5, bij klanten die daarvoor in aanmerking komen. Anthropic slaat data van het eigen platform op in de Verenigde Staten. EU-dataresidentie voor Claude kan alleen via AWS Bedrock of Google Vertex AI."
 ---
 
 De vraag Claude vs Microsoft Copilot komt bij onze klanten vaak op tafel zodra AI serieus wordt. Copilot van Microsoft zit ingebakken in Word, Excel, Outlook en Teams. Claude is de losstaande AI-assistent van Anthropic. Neem je wat er al in je Microsoft-pakket zit, of kies je een gespecialiseerde tool?
@@ -80,7 +83,7 @@ Claude is een assistent waar je je werk naartoe brengt. Je deelt documenten, dat
 | Nederlands schrijfniveau | In ons eigen werk sterk en consistent | In ons eigen werk sterk in korte taken |
 | Prijs zakelijk | Team: 20 dollar per gebruiker per maand bij jaarbetaling, 25 dollar per maand | Copilot voor bedrijven: 18,20 euro per gebruiker per maand, jaarabonnement, bovenop een Microsoft 365-licentie |
 | Training op je data | Standaard niet in Team en Enterprise | Niet |
-| Locatie van de data | Opslag in de Verenigde Staten op het eigen platform | EU Data Boundary, behalve bij Anthropic-modellen |
+| Locatie van de data | Opslag in de Verenigde Staten op het eigen platform | EU Data Boundary; bij Anthropic-modellen alleen voor Opus 5.5 en Sonnet 5.5 |
 
 Prijzen gecontroleerd op 23 november 2026 en exclusief btw of belasting. Microsoft rekent tot en met 31 december 2026 een actieprijs van 15,60 euro voor het eerste jaar. Claude Team is er voor 2 tot 150 gebruikers.
 
@@ -103,7 +106,7 @@ Kijk verder dan de chatfunctie. De winst zit vaak in de koppeling met systemen w
 
 ## Waar staat je data bij Claude en Copilot?
 
-Beide leveranciers trainen in het zakelijke abonnement standaard niet op je prompts en documenten. Het verschil zit in de locatie. Microsoft houdt Copilot-verkeer van EU-gebruikers binnen de EU Data Boundary. De Anthropic-modellen die Copilot kan gebruiken vallen daar nu buiten.
+Beide leveranciers trainen in het zakelijke abonnement standaard niet op je prompts en documenten. Het verschil zit in de locatie. Microsoft houdt Copilot-verkeer van EU-gebruikers binnen de EU Data Boundary. Voor de Anthropic-modellen in Copilot geldt dat deels. Sinds 9 december 2026 kunnen klanten die daarvoor in aanmerking komen Claude Opus 5.5 en Sonnet 5.5 binnen de EU Data Boundary laten verwerken. De beheerder kiest dat in het beheercentrum.
 
 Anthropic slaat data van het eigen platform op in de Verenigde Staten. De verwerkersovereenkomst met Standard Contractual Clauses hoort bij de zakelijke voorwaarden. Heb je EU-dataresidentie nodig, dan gebruik je Claude via AWS Bedrock of Google Vertex AI.
 

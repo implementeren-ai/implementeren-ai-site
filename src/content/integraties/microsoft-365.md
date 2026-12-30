@@ -10,7 +10,7 @@ targetKeywords:
   - claude outlook koppelen
   - claude sharepoint
   - claude in copilot
-wordCountTarget: 1499
+wordCountTarget: 1650
 priority: 2
 tier: 3
 cases:
@@ -44,14 +44,14 @@ changelogLine: null
 reviewedBy: "Camiel Wits"
 reviewedDate: 2026-11-09
 disclaimer: null
-kortAntwoord: "Claude heeft een officiële Microsoft 365 connector van Anthropic. Die leest Outlook-mail, agenda, SharePoint, OneDrive en Teams, altijd met de rechten van de ingelogde gebruiker. Je hebt een werkaccount in een Microsoft Entra-tenant nodig en een Global Administrator geeft eenmalig toestemming. Schrijven, zoals mail versturen, zet de beheerder apart aan."
+kortAntwoord: "Claude heeft een officiële Microsoft 365 connector van Anthropic. Die leest Outlook-mail, agenda, SharePoint, OneDrive en Teams, altijd met de rechten van de ingelogde gebruiker. Voor een werkaccount in een Microsoft Entra-tenant geeft een Global Administrator eenmalig toestemming; op Free, Pro, Max en Ultra kan ook een persoonlijk account. De beheerder bepaalt of Claude ook mag schrijven, zoals mail versturen."
 bronnen:
   - titel: "Claude Help Center, Set up the Microsoft 365 connector"
     url: "https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector"
-    geraadpleegd: "2026-10-29"
+    geraadpleegd: "2026-12-30"
   - titel: "Claude Help Center, Microsoft 365 connector security guide"
     url: "https://support.claude.com/en/articles/12684923-microsoft-365-connector-security-guide"
-    geraadpleegd: "2026-10-22"
+    geraadpleegd: "2026-12-30"
   - titel: "Microsoft Learn, Claude models from Anthropic in Microsoft Online Services (bijgewerkt 23 december 2026)"
     url: "https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor"
     geraadpleegd: "2026-12-30"
@@ -60,11 +60,11 @@ bronnen:
     geraadpleegd: "2026-12-30"
 faq:
   - question: "Heeft Claude een officiële Microsoft 365 connector?"
-    answer: "Ja. Anthropic levert zelf een Microsoft 365 connector voor Claude. Die werkt op Free, Pro, Max, Team en Enterprise. De connector leest Outlook-mail, agenda's, SharePoint, OneDrive en Teams. Een Global Administrator in Microsoft Entra geeft eenmalig toestemming voor de hele tenant. Je hoeft zelf geen app-registratie of eigen MCP server te bouwen."
+    answer: "Ja. Anthropic levert zelf een Microsoft 365 connector voor Claude. Die werkt op Free, Pro, Max, Ultra, Team en Enterprise. De connector leest Outlook-mail, agenda's, SharePoint, OneDrive en Teams. Een Global Administrator in Microsoft Entra geeft eenmalig toestemming voor de hele tenant. Je hoeft zelf geen app-registratie of eigen MCP server te bouwen."
   - question: "Werkt de connector met een persoonlijk Microsoft-account?"
-    answer: "Nee. De connector vraagt een werkaccount in een Microsoft Entra-tenant die bij een zakelijk Microsoft-abonnement hoort. Accounts als outlook.com of hotmail.com kunnen niet verbinden. De gebruiker moet ook een actieve Microsoft 365-licentie hebben. Zonder die licentie lukt het inloggen via de connector niet."
+    answer: "Alleen op Free, Pro, Max en Ultra. Daar kun je een persoonlijk account zoals outlook.com of hotmail.com koppelen, zonder stap van een beheerder. Op Team en Enterprise bestaat die optie niet: daar heb je een werkaccount in een Microsoft Entra-tenant nodig, met een actieve Microsoft 365-licentie."
   - question: "Kan Claude via de connector mail versturen?"
-    answer: "Alleen als de beheerder de schrijfrechten aanzet. Standaard leest de connector alleen. Met schrijfrechten kan Claude mail versturen, concepten en afspraken beheren, bestanden in OneDrive en SharePoint maken en Teams-berichten sturen. Bijlagen worden niet ondersteund. Verstuurde mail krijgt een header die aangeeft dat een agent de mail verstuurde."
+    answer: "Ja, als de schrijftools aanstaan. Heeft je organisatie de connector na 9 november 2026 voor het eerst toegevoegd, dan staan ze vanaf het begin aan. Bij oudere organisaties kunnen ze ook al aanstaan. Een beheerder kan ze blokkeren. Bijlagen worden niet ondersteund. Verstuurde mail krijgt een header die aangeeft dat een agent de mail verstuurde."
   - question: "Kan Claude alle mailboxen in mijn organisatie lezen?"
     answer: "Nee. De connector gebruikt delegated permissions. Claude werkt dus als de ingelogde gebruiker en ziet alleen wat die persoon in Microsoft 365 al mag zien. Dat geldt ook voor SharePoint: Claude zoekt in de hele tenant, maar alleen in sites waar de gebruiker zelf toegang toe heeft. Gedeelde mailboxen tellen mee als de gebruiker gedelegeerde toegang heeft."
   - question: "Is Claude in Microsoft Copilot hetzelfde als de connector?"
@@ -77,7 +77,7 @@ Claude koppelen aan Microsoft 365 doe je met de officiële Microsoft 365 connect
 
 ## Welke abonnementen kunnen de Microsoft 365 connector gebruiken?
 
-Volgens het Claude Help Center werkt de connector op alle abonnementen: Free, Pro, Max, Team en Enterprise. Aan de Microsoft-kant gelden twee eisen. Je hebt een werkaccount nodig in een Microsoft Entra-tenant die bij een zakelijk Microsoft-abonnement hoort. En de gebruiker moet een actieve Microsoft 365-licentie hebben. Persoonlijke accounts zoals outlook.com of hotmail.com kunnen niet verbinden.
+Volgens het Claude Help Center werkt de connector op alle abonnementen: Free, Pro, Max, Ultra, Team en Enterprise. Voor een werkaccount gelden aan de Microsoft-kant twee eisen. Je hebt een werkaccount nodig in een Microsoft Entra-tenant die bij een zakelijk Microsoft-abonnement hoort. En de gebruiker moet een actieve Microsoft 365-licentie hebben. Op Free, Pro, Max en Ultra kun je ook een persoonlijk Microsoft-account zoals outlook.com of hotmail.com koppelen. Dan zijn er geen Teams-tools en geen beheerdersinstellingen, en gelden de consumentenvoorwaarden van Anthropic.
 
 Voor bedrijfsdata raden we een zakelijk Claude-abonnement aan. Alleen Team, Enterprise en de API vallen onder de verwerkersovereenkomst van Anthropic. Het verschil tussen de abonnementen lees je in [Pro, Team of Enterprise](/prijs/pro-vs-team-vs-enterprise), en wat de DPA dekt in [de Anthropic verwerkersovereenkomst](/compliance/anthropic-dpa).
 
@@ -105,39 +105,39 @@ Je kunt ook losse Graph-rechten intrekken onder **Permissions** > **Admin consen
 
 ## Wat leest de Claude Microsoft 365 connector per app?
 
-De connector werkt met delegated permissions. Claude handelt als de ingelogde gebruiker en kan alleen bij data die die gebruiker in Microsoft 365 al mag zien. Zonder extra instelling zijn alle rechten alleen-lezen.
+De connector werkt met delegated permissions. Claude handelt als de ingelogde gebruiker en kan alleen bij data die die gebruiker in Microsoft 365 al mag zien. Lezen en zoeken werken na de toestemming. Of Claude ook mag schrijven, hangt af van de schrijftools.
 
-Tabel: wat de Microsoft 365 connector per app kan, stand 22 oktober 2026.
+Tabel: wat de Microsoft 365 connector per app kan met een werkaccount, stand 30 december 2026.
 
-| App | Lezen (standaard) | Schrijven (na aanzetten schrijfrechten) | Beperking |
+| App | Lezen | Schrijven (met schrijftools aan) | Beperking |
 |---|---|---|---|
 | Outlook-mail | Eigen mailbox, de map Archief en gedeelde mailboxen met gedelegeerde toegang | Mail versturen, concepten beheren, mailboxinstellingen wijzigen | Geen Online Archive, geen bijlagen bij versturen |
-| Agenda | Eigen afspraken en gedeelde agenda's | Afspraken maken en wijzigen | Deelnemers krijgen een uitnodiging of update van Microsoft 365 |
-| SharePoint | Zoeken in de hele tenant, binnen de rechten van de gebruiker | Bestanden maken en bijwerken | Zoeken beperken tot één site kan niet |
-| OneDrive | Eigen bestanden en bestanden waar de gebruiker bij kan | Bestanden maken en bijwerken | Verwijderde items gaan naar de prullenbak |
+| Agenda | Eigen afspraken en gedeelde agenda's | Afspraken maken, wijzigen, verwijderen en beantwoorden | Deelnemers krijgen een uitnodiging of update van Microsoft 365 |
+| SharePoint | Zoeken in de hele tenant, binnen de rechten van de gebruiker | Bestanden maken, bijwerken, verplaatsen en verwijderen | Zoeken beperken tot één site kan niet |
+| OneDrive | Eigen bestanden en bestanden waar de gebruiker bij kan | Bestanden maken, bijwerken, verplaatsen en verwijderen | Verwijderde items gaan naar de prullenbak |
 | Teams | Chats, kanaalberichten, vergaderingen, transcripties en opnames | Berichten sturen en beantwoorden, nieuwe chat starten | Teams-instellingen en rechten wijzigen kan niet |
 
 Claude leest Word, Excel en PowerPoint (ook de oude .doc, .xls en .ppt), pdf en platte tekst zoals .txt, .md en .csv. OneNote-bestanden kan de connector niet lezen.
 
-## Hoe zet je de schrijfrechten van de connector aan?
+## Hoe regel je de schrijfrechten van de connector?
 
-Lezen en zoeken werken direct. Voor schrijven zijn extra stappen nodig. Organisaties die de connector al gebruikten voordat de schrijfrechten er waren, hebben ze standaard geblokkeerd.
+Lezen en zoeken werken direct. Of schrijven aanstaat, hangt af van wanneer je organisatie de connector heeft toegevoegd. Was dat na 9 november 2026 voor het eerst, dan staan de schrijftools vanaf het begin aan. Bij oudere organisaties kunnen ze ook al aanstaan. Wil je dat Claude alleen leest, zet dan elke schrijftool op **Blocked**.
 
 1. Laat de Global Administrator opnieuw toestemming geven als je tenant al toestemming gaf voordat de schrijfrechten bestonden.
-2. Zet in Claude onder **Organization settings** > **Connectors** > **Microsoft 365** de rechten per tool.
+2. Kies in Claude onder **Organization settings** > **Connectors** > **Microsoft 365** per schrijftool **Always allow**, **Always ask** of **Blocked**.
 3. Op Enterprise kun je schrijven beperken tot bepaalde gebruikers via custom roles.
-4. Stel de Teams-tools apart in. Versturen, posten en antwoorden staan op **Ask** of **Blocked**, zodat de medewerker elk bericht bevestigt. Een nieuwe chat starten mag op **Allow**.
+4. Wil je dat medewerkers elke mail, agenda-actie en elk Teams-bericht bevestigen, zet die tools dan op **Always ask**. Met **Always allow** kan Claude een tool gebruiken zonder eerst te vragen.
 5. Test het door Claude een mail te laten opstellen zonder te versturen.
 
 Houd rekening met een paar regels. Mail die Claude verstuurt, krijgt een header die aangeeft dat een agent hem verstuurde. Bestanden, afspraken en Teams-berichten krijgen dat label niet. Bijlagen worden niet ondersteund bij versturen, doorsturen en concepten. Er gelden limieten per gebruiker op het aantal acties en ontvangers.
 
 ## Wat gebeurt er met je data bij de koppeling?
 
-Je documenten en mail blijven in je eigen Microsoft-tenant. De connector haalt data alleen op als een vraag erom vraagt en bewaart de inhoud van bestanden niet in een cache. Wat Claude ophaalt, staat wel in het gesprek als je dat gesprek bewaart. In een gedeeld gesprek zien anderen alleen het antwoord van Claude.
+Je originele documenten en mail blijven in je eigen Microsoft-tenant. De connector haalt data op als een vraag erom vraagt en bewaart de inhoud van bestanden niet in een cache. Volgens de security guide kijkt Claude Duet daarnaast om de paar uur en voor de ochtendbriefing in je gekoppelde apps. Van sommige bestanden en mailbijlagen kan Claude een kopie buiten Microsoft 365 opslaan; die functie wordt geleidelijk uitgerold. Wat Claude ophaalt, blijft bewaard bij het gesprek als je dat bewaart. In een gedeeld gesprek zien anderen alleen het antwoord van Claude, en collega's kunnen mogelijk bestanden openen die Claude je daarin gaf.
 
-Elke Graph-aanroep van de connector komt in het Microsoft 365-auditlog van je organisatie, met tijd, gebruiker, actie en bron. Anthropic logt zelf het inloggen en de toolaanroepen. Toegang loopt af na 90 dagen zonder gebruik. Een medewerker kan de koppeling verbreken onder **Customize** > **Connectors**, en een eigenaar kan de connector voor de hele organisatie verwijderen.
+Elke Graph-aanroep van de connector komt in het Microsoft 365-auditlog van je organisatie, met tijd, gebruiker, actie en bron. Anthropic logt zelf het inloggen en de toolaanroepen. Toegang loopt standaard af na 90 dagen zonder gebruik. Een medewerker kan de koppeling verbreken onder **Customize** > **Connectors**, en een eigenaar kan de connector voor de hele organisatie verwijderen.
 
-Een punt voor je Conditional Access-beleid: na het inloggen doen de servers van Anthropic de verzoeken. Entra ziet die als afkomstig van het IP-bereik 160.79.104.0/21 van Anthropic. Een locatieregel die alleen je kantoornetwerk toelaat, blokkeert de connector dan voor iedereen. Het Help Center beschrijft hoe je dat bereik als named location toevoegt.
+Een punt voor je Conditional Access-beleid: na het inloggen doen de servers van Anthropic de verzoeken. Entra ziet die als afkomstig van de IP-bereiken 160.79.104.0/21 en 153.61.216.0/21 van Anthropic. Een locatieregel die alleen je kantoornetwerk toelaat, blokkeert de connector dan voor iedereen. Het Help Center beschrijft hoe je die bereiken als named location uitsluit.
 
 De security guide zegt niet in welke regio de data wordt verwerkt. Op het eigen platform van Anthropic slaat Anthropic data op in de Verenigde Staten, zie [Claude-data in de EU houden](/compliance/eu-hosting). Zet je gevoelige persoonsgegevens in Claude, kijk dan ook naar [zero data retention](/compliance/zero-data-retention) en naar [is Claude veilig voor bedrijfsdata](/compliance/is-claude-veilig). Verwerk je via de connector persoonsgegevens met een hoog risico, maak dan eerst een DPIA met het [DPIA-stappenplan voor Claude](/compliance/dpia-stappenplan).
 
@@ -155,7 +155,7 @@ Sinds 9 december 2026 kunnen klanten die onder de EU Data Boundary van Microsoft
 
 Had je Claude al vóór 9 december 2026 aangezet, dan staat **Models hosted within and outside the EU** geselecteerd. Wil je dat alle verwerking binnen de EU Data Boundary blijft, kies dan **Models hosted within the EU** en zet flex routing uit. Anders kan verwerking bij piekdrukte toch daarbuiten plaatsvinden.
 
-De aparte keuze voor alleen de Microsoft 365-apps verviel op 9 december 2026. Wie die had gekozen, of nog niets, staat nu op **All users**. Andere keuzes, ook **No users**, bleven gelijk. Sommige nieuwe modellen, zoals Fable 5.0, vallen onder "Anthropic models with Data Retention". Die vragen een aparte opt-in en dan gelden de voorwaarden en de DPA van Anthropic, met bewaring tot 30 dagen.
+De aparte keuze voor alleen de Microsoft 365-apps verviel op 9 december 2026. Wie die had gekozen, of nog niets, staat nu op **All users**. Andere keuzes, ook **No users**, bleven gelijk. Voor sommige nieuwe modellen, door Microsoft "Covered Models" genoemd, zoals de Fable-modellen en Opus 5.6, kunnen andere voorwaarden gelden. Bij sommige organisaties is Anthropic ook daarvoor subverwerker en gelden alleen de voorwaarden van Microsoft, zonder extra opt-in. Andere organisaties moeten ze apart aanzetten onder "Anthropic models with Data Retention". Dan gelden de voorwaarden en de DPA van Anthropic en bewaart Anthropic de meeste invoer en uitvoer tot 30 dagen, gemarkeerde inhoud langer.
 
 <!-- figuur:1 -->
 
