@@ -103,7 +103,7 @@ Het korte antwoord: ze doen verschillend werk. Microsoft 365 Copilot werkt in de
 | Aantal gebruikers | Tot 300 | Tot 200 |
 | Btw | Exclusief btw | Niet vermeld |
 
-Microsoft toont op de Nederlandse pagina prijzen in euro. Tot en met 31 december 2026 betalen bestaande Microsoft 365-klanten met een jaarcontract het eerste jaar €15,60. Die actie geldt niet voor proefabonnementen. Voor sommige geavanceerde functies en agents rekent Microsoft daarnaast per gebruik, bovenop de licentie.
+Microsoft toont op de Nederlandse pagina prijzen in euro. Voor sommige geavanceerde functies en agents rekent Microsoft daarnaast per gebruik, bovenop de licentie.
 
 OpenAI noemt de Business-prijs in dollars. Volgens het Helpcentrum hanteert OpenAI lokale prijzen en rekent het in de EER af in euro. Het precieze eurobedrag zie je bij het afrekenen. Wij rekenen het niet zelf om. Over het minimum is OpenAI niet eenduidig: het Helpcentrum noemt 1 plek om een Business-werkruimte te starten, de prijspagina nog 2 gebruikers. Naast Standard is er een Premium-plek met hogere gebruikslimieten voor 100 dollar per maand bij jaarbetaling. ChatGPT Enterprise heeft geen online prijs; daarvoor ga je naar sales.
 

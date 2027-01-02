@@ -80,7 +80,7 @@ faq:
   - question: Kan ik Copilot Chat uitzetten voor mijn medewerkers?
     answer: 'Ja. Je kunt het losmaken uit de navigatiebalk, de Copilot-app via Integrated Apps blokkeren of alleen aanbieden aan een groep met licenties, en Copilot Chat in Teams en Edge apart beperken. Let op: blokkeren via Integrated Apps geldt voor de hele tenant, ook voor mensen met een betaalde licentie.'
   - question: Wat kost de betaalde Copilot-licentie voor het MKB?
-    answer: 'Microsoft 365 Copilot Bedrijven kost €18,20 per gebruiker per maand bij een jaarabonnement, exclusief btw, voor organisaties tot 300 gebruikers. Bestaande klanten met een geschikt Business-abonnement betalen tot en met 31 december 2026 het eerste jaar €15,60.'
+    answer: 'Microsoft 365 Copilot Bedrijven kost €18,20 per gebruiker per maand bij een jaarabonnement, exclusief btw, voor organisaties tot 300 gebruikers.'
 ---
 
 Heb je Microsoft 365 voor je bedrijf, dan heb je waarschijnlijk al een AI-assistent die je niet hebt besteld. Microsoft 365 Copilot Chat zit zonder extra kosten in geschikte Microsoft 365-abonnementen. Veel MKB-eigenaren weten dat niet, of denken dat het dezelfde Copilot is als de betaalde versie. Dat klopt niet helemaal.

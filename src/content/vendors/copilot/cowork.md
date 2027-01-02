@@ -113,10 +113,9 @@ Voor het MKB is Copilot Business (in het Nederlands Microsoft 365 Copilot Bedrij
 | Betaling | Prijs per gebruiker per maand |
 |---|---|
 | Jaarlijks | €18,20 |
-| Jaarlijks, met kortingsaanbieding (alleen eerste jaar) | €15,60 |
 | Maandelijks | €21,84 |
 
-De kortingsaanbieding geldt van 1 juli 2026 tot en met 31 december 2026. Zowel het jaarabonnement als het maandabonnement wordt automatisch verlengd. Let op dat die prijs alleen de licentie dekt. Copilot Business bevat toegang tot Cowork, maar het gebruik wordt apart gefactureerd, dus er kunnen extra kosten bovenop komen.
+Zowel het jaarabonnement als het maandabonnement wordt automatisch verlengd. Let op dat die prijs alleen de licentie dekt. Copilot Business bevat toegang tot Cowork, maar het gebruik wordt apart gefactureerd, dus er kunnen extra kosten bovenop komen.
 
 ## Copilot Cowork prijs: 0,01 dollar per credit, ongeveer 1 tot 7 dollar per lichte of middelzware taak
 

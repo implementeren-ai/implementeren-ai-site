@@ -34,7 +34,7 @@ vendor: copilot
 soort: prijs
 claudeSibling: /prijs
 disclaimer: fiscaal
-kortAntwoord: 'Microsoft 365 Copilot Bedrijven kost €18,20 per gebruiker per maand bij een jaarabonnement en €21,84 met een maandabonnement, exclusief btw. Je hebt er een Microsoft 365 Business-abonnement voor nodig en het werkt tot 300 gebruikers. Tot en met 31 december 2026 betalen bestaande klanten het eerste jaar €15,60. Grotere organisaties betalen €26,00 voor Microsoft 365 Copilot. Copilot Chat zit zonder extra kosten in je Microsoft 365-abonnement. Stand 23 november 2026.'
+kortAntwoord: 'Microsoft 365 Copilot Bedrijven kost €18,20 per gebruiker per maand bij een jaarabonnement en €21,84 met een maandabonnement, exclusief btw. Je hebt er een Microsoft 365 Business-abonnement voor nodig en het werkt tot 300 gebruikers. Grotere organisaties betalen €26,00 voor Microsoft 365 Copilot. Copilot Chat zit zonder extra kosten in je Microsoft 365-abonnement. Stand 23 november 2026.'
 bronnen:
   - titel: 'Microsoft Ondersteuning, Hoe Copilot Chat werkt met en zonder een Microsoft Copilot-licentie'
     url: https://support.microsoft.com/nl-nl/microsoft-365-copilot/how-copilot-chat-works-with-and-without-a-microsoft-365-copilot-license
@@ -60,6 +60,12 @@ bronnen:
   - titel: 'Microsoft Support, What Copilot license do I have'
     url: https://support.microsoft.com/en-US/Microsoft-365-Copilot/what-copilot-license-do-i-have
     geraadpleegd: 5 november 2026
+  - titel: 'Microsoft, prijzen van Microsoft 365 Copilot voor bedrijven'
+    url: https://www.microsoft.com/nl-nl/microsoft-365-copilot/pricing
+    geraadpleegd: 2 januari 2027
+  - titel: 'Microsoft Partner Center, December 2026 announcements'
+    url: https://learn.microsoft.com/en-us/partner-center/announcements/2026-december
+    geraadpleegd: 2 januari 2027
 faq:
   - question: Wat kost Microsoft 365 Copilot voor een klein bedrijf?
     answer: 'Microsoft 365 Copilot Bedrijven kost €18,20 per gebruiker per maand bij een jaarabonnement en €21,84 per gebruiker per maand met een maandabonnement. De prijzen zijn exclusief btw. Daarnaast heb je een Microsoft 365 Business-abonnement nodig, bijvoorbeeld Business Basic voor €6,07 per gebruiker per maand.'
@@ -70,7 +76,7 @@ faq:
   - question: Zijn de Copilot-prijzen inclusief of exclusief btw?
     answer: 'Exclusief. Bij elke prijs op de Nederlandse pagina van Microsoft staat "De prijs is exclusief btw." Kijk op je factuur hoe de btw is berekend en laat je boekhouder bepalen hoe je het verwerkt.'
   - question: Kan ik Copilot zakelijk gratis proberen?
-    answer: 'Microsoft biedt een proefperiode van een maand. Je hebt een creditcard nodig om je aan te melden, en na de maand gaat het automatisch over in een betaald abonnement. De tijdelijke korting van €15,60 geldt niet voor proefabonnementen.'
+    answer: 'Microsoft biedt een proefperiode van een maand. Je hebt een creditcard nodig om je aan te melden, en na de maand gaat het automatisch over in een betaald abonnement.'
   - question: Kan een zzp'er Microsoft 365 Copilot nemen?
     answer: 'Ja. De Business-abonnementen van Microsoft 365 gelden voor 1 tot 300 gebruikers, dus je kunt met één gebruiker beginnen. Je hebt dan wel een geschikt Microsoft 365 Business-abonnement nodig om Copilot Bedrijven aan toe te voegen.'
 ---
@@ -90,7 +96,7 @@ Er zijn twee Copilot-licenties voor bedrijven. Welke je nodig hebt, hangt af van
 
 Alle prijzen zijn per gebruiker per maand en exclusief btw. Let op het verschil in de laatste kolom. Bij Copilot Bedrijven is €21,84 een maandabonnement. Bij Microsoft 365 Copilot is €27,30 de prijs als je een jaarabonnement per maand betaalt.
 
-Op de pagina staat nu ook een actie. Bestaande Microsoft 365-klanten met een geschikt Business-abonnement betalen voor Copilot Bedrijven het eerste jaar €15,60 in plaats van €18,20. De actie loopt van 1 juli tot en met 31 december 2026, vraagt een jaarlijkse commitment en geldt niet voor proefabonnementen. Na het eerste jaar betaal je de normale prijs. Reken daarom met €18,20 als je verder kijkt dan twaalf maanden.
+De korting voor het eerste jaar op de [prijspagina van Microsoft](https://www.microsoft.com/nl-nl/microsoft-365-copilot/pricing) gold volgens de voetnoot tot en met 31 december 2026. Voor Microsoft-partners is een promotie van maximaal 15% op Copilot Business [verlengd tot en met 30 juni 2027](https://learn.microsoft.com/en-us/partner-center/announcements/2026-december). Koop je via een partner, vraag dan of die korting voor jou geldt. Reken voor de lange termijn met €18,20 (gecontroleerd op 2 januari 2027).
 
 ## Copilot Business: welk abonnement heb je nodig?
 
@@ -147,7 +153,7 @@ Hieronder de licentie Copilot Bedrijven, zonder het Microsoft 365-abonnement dat
 | 10 | €182,00 | €218,40 | €436,80 |
 | 25 | €455,00 | €546,00 | €1.092,00 |
 
-Een team van tien betaalt met een jaarabonnement €2.184 per jaar en met een maandabonnement €2.620,80. Valt je eerste jaar onder de actie, dan is het eerste jaar €156 per maand voor tien mensen, dus €1.872.
+Een team van tien betaalt met een jaarabonnement €2.184 per jaar en met een maandabonnement €2.620,80.
 
 Begin je vanaf nul met Business Standard met Copilot, dan kost hetzelfde team van tien €203,60 per maand bij een jaarabonnement. Daar zitten dan ook je mail, Office-apps en opslag in.
 
