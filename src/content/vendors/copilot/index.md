@@ -69,7 +69,7 @@ faq:
   - question: Heet Microsoft 365 Copilot nu Microsoft Copilot?
     answer: 'Ja. Volgens Microsoft Learn heet Microsoft 365 Copilot nu Microsoft Copilot en Microsoft 365 Copilot Chat nu Microsoft Copilot Chat. Licenties en schermen kunnen tijdens de overgang nog de oude naam gebruiken. Op de Nederlandse prijspagina heet de MKB-licentie op 5 november 2026 nog Microsoft 365 Copilot Bedrijven.'
   - question: Wat kost Copilot zakelijk voor een klein bedrijf?
-    answer: 'Microsoft 365 Copilot Bedrijven kost €18,20 per gebruiker per maand bij een jaarabonnement, exclusief btw. Bestaande klanten met een geschikt Business-abonnement betalen tot en met 31 december 2026 het eerste jaar €15,60. Heb je nog geen Microsoft 365, dan kost Business Standard met Copilot €20,36 en Business Premium met Copilot €27,73 per gebruiker per maand.'
+    answer: 'Microsoft 365 Copilot Bedrijven kost €18,20 per gebruiker per maand bij een jaarabonnement, exclusief btw. Heb je nog geen Microsoft 365, dan kost Business Standard met Copilot €20,36 en Business Premium met Copilot €27,73 per gebruiker per maand.'
   - question: Wat is Copilot Business?
     answer: 'Copilot Business is de naam die Microsoft Learn gebruikt voor de invoegtoepassing voor organisaties tot 300 gebruikers met een Microsoft 365 Business-abonnement. Op de Nederlandse pagina heet het Microsoft 365 Copilot Bedrijven. Je krijgt dezelfde Copilot-functies als grote organisaties, met een jaarlijkse commitment.'
   - question: Kan Copilot bestanden zien die een medewerker niet hoort te zien?
@@ -117,7 +117,7 @@ Wil je dat Copilot meeschrijft in Word, notuleert in Teams of je inbox doorzoekt
 
 Copilot Bedrijven is de route als je al Microsoft 365 hebt. Volgens Microsoft Learn voeg je het toe aan Business Basic, Standard of Premium, aan Apps for Business of aan Teams Essentials. Het werkt tot 300 gebruikers per tenant en vraagt een jaarlijkse commitment. Je krijgt dezelfde Copilot-functies als grote organisaties.
 
-Tot en met 31 december 2026 betalen bestaande klanten met een geschikt Business-abonnement het eerste jaar €15,60. Na dat jaar geldt de normale prijs, dus reken voor de lange termijn met €18,20. Dat is ruim 218 euro per gebruiker per jaar.
+Een jaar Copilot Bedrijven kost je zo ruim 218 euro per gebruiker.
 
 Bij elke prijs staat een voetnoot: voor sommige geavanceerde AI-functies betaal je gebruikskosten bovenop de licentie. De proefperiode duurt een maand, vraagt een creditcard en gaat daarna automatisch over in een betaald abonnement.
 
