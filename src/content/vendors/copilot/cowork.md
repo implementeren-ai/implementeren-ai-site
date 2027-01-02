@@ -51,7 +51,7 @@ bronnen:
   geraadpleegd: 10 november 2026
 - titel: Microsoft, Microsoft 365 Copilot Bedrijven (regio Nederland)
   url: https://www.microsoft.com/nl-nl/microsoft-365-copilot/business
-  geraadpleegd: 2 januari 2027
+  geraadpleegd: 10 november 2026
 - titel: Microsoft Learn, Usage-based billing for Copilot Credits (setup)
   url: https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-copilot-credits-setup
   geraadpleegd: 10 november 2026
